@@ -1,0 +1,785 @@
+{
+  "en": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "few",
+      "one",
+      "other",
+      "two"
+    ]
+  },
+  "ru": {
+    "plural": [
+      "few",
+      "many",
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "uk": {
+    "plural": [
+      "few",
+      "many",
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "few",
+      "other"
+    ]
+  },
+  "zh": {
+    "plural": [
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "hi": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "few",
+      "many",
+      "one",
+      "other",
+      "two"
+    ]
+  },
+  "ur": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "mr": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "few",
+      "one",
+      "other",
+      "two"
+    ]
+  },
+  "es": {
+    "plural": [
+      "many",
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "pt": {
+    "plural": [
+      "many",
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "it": {
+    "plural": [
+      "many",
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "many",
+      "other"
+    ]
+  },
+  "ar": {
+    "plural": [
+      "few",
+      "many",
+      "one",
+      "other",
+      "two",
+      "zero"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "fr": {
+    "plural": [
+      "many",
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "one",
+      "other"
+    ]
+  },
+  "de": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "bn": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "few",
+      "many",
+      "one",
+      "other",
+      "two"
+    ]
+  },
+  "id": {
+    "plural": [
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "ms": {
+    "plural": [
+      "other"
+    ],
+    "selectordinal": [
+      "one",
+      "other"
+    ]
+  },
+  "ja": {
+    "plural": [
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "te": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "ta": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "kn": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "ml": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "tr": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "az": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "few",
+      "many",
+      "one",
+      "other"
+    ]
+  },
+  "yue": {
+    "plural": [
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "vi": {
+    "plural": [
+      "other"
+    ],
+    "selectordinal": [
+      "one",
+      "other"
+    ]
+  },
+  "ko": {
+    "plural": [
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "fa": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "pa": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "si": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "gu": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "few",
+      "many",
+      "one",
+      "other",
+      "two"
+    ]
+  },
+  "or": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "few",
+      "many",
+      "one",
+      "other",
+      "two"
+    ]
+  },
+  "as": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "few",
+      "many",
+      "one",
+      "other",
+      "two"
+    ]
+  },
+  "th": {
+    "plural": [
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "lo": {
+    "plural": [
+      "other"
+    ],
+    "selectordinal": [
+      "one",
+      "other"
+    ]
+  },
+  "am": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "my": {
+    "plural": [
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "pl": {
+    "plural": [
+      "few",
+      "many",
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "cs": {
+    "plural": [
+      "few",
+      "many",
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "sk": {
+    "plural": [
+      "few",
+      "many",
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "uz": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "ro": {
+    "plural": [
+      "few",
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "one",
+      "other"
+    ]
+  },
+  "sq": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "many",
+      "one",
+      "other"
+    ]
+  },
+  "nl": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "af": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "sv": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "one",
+      "other"
+    ]
+  },
+  "da": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "nb": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "nn": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "is": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "km": {
+    "plural": [
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "kk": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "many",
+      "other"
+    ]
+  },
+  "ky": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "ku": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "ckb": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "el": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "hu": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "one",
+      "other"
+    ]
+  },
+  "fi": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "et": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "sr": {
+    "plural": [
+      "few",
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "bg": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "hr": {
+    "plural": [
+      "few",
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "sl": {
+    "plural": [
+      "few",
+      "one",
+      "other",
+      "two"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "bs": {
+    "plural": [
+      "few",
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "mk": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "many",
+      "one",
+      "other",
+      "two"
+    ]
+  },
+  "tg": {
+    "plural": [
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "he": {
+    "plural": [
+      "one",
+      "other",
+      "two"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "tk": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "few",
+      "other"
+    ]
+  },
+  "hy": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "one",
+      "other"
+    ]
+  },
+  "ka": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "many",
+      "one",
+      "other"
+    ]
+  },
+  "tt": {
+    "plural": [
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "ba": {
+    "plural": [
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "mn": {
+    "plural": [
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "be": {
+    "plural": [
+      "few",
+      "many",
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "few",
+      "other"
+    ]
+  },
+  "lt": {
+    "plural": [
+      "few",
+      "many",
+      "one",
+      "other"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "lv": {
+    "plural": [
+      "one",
+      "other",
+      "zero"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  },
+  "ga": {
+    "plural": [
+      "few",
+      "many",
+      "one",
+      "other",
+      "two"
+    ],
+    "selectordinal": [
+      "one",
+      "other"
+    ]
+  },
+  "cy": {
+    "plural": [
+      "few",
+      "many",
+      "one",
+      "other",
+      "two",
+      "zero"
+    ],
+    "selectordinal": [
+      "few",
+      "many",
+      "one",
+      "other",
+      "two",
+      "zero"
+    ]
+  },
+  "mt": {
+    "plural": [
+      "few",
+      "many",
+      "one",
+      "other",
+      "two"
+    ],
+    "selectordinal": [
+      "other"
+    ]
+  }
+}
